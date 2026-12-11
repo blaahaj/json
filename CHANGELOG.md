@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.0](https://github.com/blaahaj/json/compare/v1.0.1...v1.1.0) (2026-12-11)
+
+
+### Features
+
+* add plugin system for handling non-JSON types ([#6](https://github.com/blaahaj/json/issues/6)) ([3afe097](https://github.com/blaahaj/json/commit/3afe0974d55240ea3b61964e99df73a49f75d03e))
+* provide readonly equivalents of JSONValue, etc ([3afe097](https://github.com/blaahaj/json/commit/3afe0974d55240ea3b61964e99df73a49f75d03e))
+
 ## [1.0.1](https://github.com/blaahaj/json/compare/v1.0.0...v1.0.1) (2025-07-12)
 
 
