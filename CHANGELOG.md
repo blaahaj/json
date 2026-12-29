@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/blaahaj/json/compare/v1.1.0...v1.2.0) (2026-12-29)
+
+
+### Features
+
+* add the `undefined` plugin ([#8](https://github.com/blaahaj/json/issues/8)) ([c515be7](https://github.com/blaahaj/json/commit/c515be7e4ad2e6cfdee0cf94c1db49b8e5636c93))
+
 ## [1.1.0](https://github.com/blaahaj/json/compare/v1.0.1...v1.1.0) (2026-12-11)
 
 
