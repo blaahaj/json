@@ -56,6 +56,7 @@ Use `.encode` to take non-JSON-safe data and make it JSON-safe; use `.decode` to
 
 The following plugins are provided:
 
+- `UNDEFINED_PLUGIN` (for not discarding `undefined`)
 - `DATE_PLUGIN` (for `Date` objects)
 - `MAP_PLUGIN` (for `Map` objects)
 - `SET_PLUGIN` (for `Set` objects)
